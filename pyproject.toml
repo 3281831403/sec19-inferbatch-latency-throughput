@@ -1,0 +1,8 @@
+[project]
+name = "sec19-inferbatch-latency-throughput"
+version = "0.1.0"
+description = "Batch latency model trading prediction accuracy against serialized model bytes"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
